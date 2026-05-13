@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="theme-color" content="#0b0f14" />
+<title>SB Cop Radar</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <span>SB Cop Radar</span>
+  </div>
+  <div class="status" id="status">loading…</div>
+</header>
+
+<div id="map"></div>
+
+<div class="legend" id="legend"></div>
+
+<div class="fab-stack">
+  <button class="fab locate" id="locateBtn" title="Center on me">⌖</button>
+  <button class="fab primary" id="addBtn" title="Report a sighting">＋</button>
+</div>
+
+<div class="sheet hidden" id="sheet">
+  <div class="sheet-card">
+    <h2 id="sheetTitle">Report a sighting</h2>
+    <p class="sheet-sub" id="sheetSub">Tap the map where you saw them, or use your location.</p>
+    <div class="type-grid" id="typeGrid"></div>
+    <textarea id="noteInput" placeholder="Note (optional) — direction, lane, plate fragment…" maxlength="140"></textarea>
+    <div class="sheet-actions">
+      <button class="ghost" id="cancelBtn">Cancel</button>
+      <button class="primary" id="submitBtn" disabled>Drop pin</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="app.js" type="module"></script>
+</body>
+</html>
